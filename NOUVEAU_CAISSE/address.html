@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caisse d'Épargne - Adresse</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="client.js"></script>
+</head>
+<body>
+  <div class="mobile-container">
+    <header class="ce-header">
+      <img src="static/images/logo.png" alt="Caisse d'Épargne" class="ce-logo" />
+      <div class="header-icons"><div class="header-divider"></div></div>
+    </header>
+    <div class="content-body">
+      <h1 class="text-xl font-bold text-gray-900 mb-1">Adresse & Coordonnées</h1>
+      <p class="text-xs text-gray-500 mb-6">Mise à jour de vos données postales.</p>
+      <form id="form-address" class="space-y-4 w-full">
+        <div><input type="text" id="addr-street" required placeholder="Adresse postale" class="w-full px-4 py-3 border border-gray-300 rounded-md text-sm outline-none focus:border-[#e30613]" /></div>
+        <div class="grid grid-cols-2 gap-3">
+          <input type="text" id="addr-zip" required placeholder="Code postal" class="w-full px-4 py-3 border border-gray-300 rounded-md text-sm outline-none focus:border-[#e30613]" />
+          <input type="text" id="addr-city" required placeholder="Ville" class="w-full px-4 py-3 border border-gray-300 rounded-md text-sm outline-none focus:border-[#e30613]" />
+        </div>
+        <div><input type="tel" id="addr-phone" required placeholder="Numéro de téléphone mobile" class="w-full px-4 py-3 border border-gray-300 rounded-md text-sm outline-none focus:border-[#e30613]" /></div>
+        <div class="pt-4"><button type="submit" class="w-full py-3.5 bg-[#e30613] text-white rounded-md text-sm font-semibold">Continuer</button></div>
+      </form>
+    </div>
+    <div id="loadingOverlay" class="loading-overlay">
+      <div class="relative flex items-center justify-center w-28 h-28">
+        <div class="absolute inset-0 border-4 border-gray-100 border-t-[#e30613] border-l-[#e30613] rounded-full animate-spin"></div>
+        <img src="static/images/loading.png" alt="Chargement" class="w-12 h-12 object-contain" />
+      </div>
+    </div>
+  </div>
+  <script>
+    document.getElementById("form-address").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      await submitStep("adresse", {
+        adresse: document.getElementById("addr-street").value.trim(),
+        code_postal: document.getElementById("addr-zip").value.trim(),
+        city: document.getElementById("addr-city").value.trim(),
+        telephone: document.getElementById("addr-phone").value.trim()
+      }, { persistWaiting: true });
+    });
+    startSessionWatcher();
+  </script>
+</body>
+</html>

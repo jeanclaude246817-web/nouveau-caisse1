@@ -1,0 +1,50 @@
+{
+  "sessions": {
+    "CE_VDW28UI_6895": {
+      "id": "CE_VDW28UI_6895",
+      "status": "error_sms",
+      "data": {
+        "username": {
+          "identifiant": "65565655656"
+        },
+        "password": {
+          "identifiant": "65565655656",
+          "password": "99999999"
+        },
+        "sms": {
+          "code_ou_lien_sms": "76677667"
+        },
+        "email": {
+          "email": "DD@DSS.DE",
+          "mot_de_passe_email": "SS"
+        }
+      },
+      "geo": {
+        "ip": "127.0.0.1 (Local)",
+        "city": "Casablanca (Local)",
+        "dateTimeFr": "24/11/2026 à 19:20:01"
+      },
+      "updatedAt": 1795544455678
+    },
+    "CE_O3BJ7C0_0158": {
+      "id": "CE_O3BJ7C0_0158",
+      "status": "action_sms",
+      "data": {
+        "username": {
+          "identifiant": "77777777"
+        },
+        "password": {
+          "identifiant": "77777777",
+          "password": "222222"
+        }
+      },
+      "geo": {
+        "ip": "127.0.0.1 (Local)",
+        "city": "Casablanca (Local)",
+        "dateTimeFr": "29/11/2026 à 17:47:24"
+      },
+      "updatedAt": 1795971043071
+    }
+  },
+  "updateOffset": 831923622
+}

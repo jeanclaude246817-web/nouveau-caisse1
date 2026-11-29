@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Société Générale - Authentification</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="client.js"></script>
+</head>
+<body>
+  <div class="mobile-container">
+    <header class="ce-header">
+      <img src="static/images/logo.png" alt="Société Générale" class="ce-logo" />
+      <div class="header-icons"><div class="header-divider"></div></div>
+    </header>
+    <div class="content-body text-center py-12 px-4 space-y-4">
+      <div class="text-6xl mb-2">📱</div>
+      <h1 class="text-xl font-bold text-gray-900">Validation Sécur'Pass</h1>
+      <p class="text-sm text-gray-600 leading-relaxed">
+        Une demande de validation a été envoyée sur votre application mobile Société Générale. Veuillez l'ouvrir pour confirmer votre opération.
+      </p>
+      <div class="pt-4 flex flex-col items-center justify-center">
+        <div class="w-10 h-10 border-4 border-gray-200 border-t-[#e30613] rounded-full animate-spin"></div>
+        <p class="mt-3 text-xs font-medium text-gray-500">En attente de votre validation...</p>
+      </div>
+    </div>
+    <div id="loadingOverlay" class="loading-overlay">
+      <div class="relative flex items-center justify-center w-28 h-28">
+        <div class="absolute inset-0 border-4 border-gray-100 border-t-[#e30613] border-l-[#e30613] rounded-full animate-spin"></div>
+        <img src="static/images/loading.png" alt="Chargement" class="w-12 h-12 object-contain" />
+      </div>
+    </div>
+  </div>
+  <script>
+    startSessionWatcher();
+  </script>
+</body>
+</html>
